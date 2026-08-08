@@ -1,0 +1,15 @@
+[project]
+name = "goit-algo-fp"
+version = "0.1.0"
+description = "Фінальний проєкт: списки, фрактали, Дейкстра, купи, обходи, жадібні/ДП, Монте-Карло"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.0",
+    "networkx>=3.4",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.1",
+]
